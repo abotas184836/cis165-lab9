@@ -6,8 +6,8 @@ Required test cases
 | [1,4,9,16,9,7,4,9,11] | [11,9,4,7,9,16,9,4,1]. | [11,9,4,7,9,16,9,4,1]. | Match |
 | [1,2,3,4] with temporary SIZE 4 | [4,3,2,1]; checks even length. | [4,3,2,1]. | Match |
 | [5] with temporary SIZE 1 | [5]; no swaps needed. | [5]. | Match |
-| [1,1,3,3,2,2] | [2,2,3,3,1,1] | [2,2,3,3,1,1] | Match |
-| [11,79,35,58,80,21,59,66,100,98] | Every position is the reverse of the recorded original array; final source uses rand() and swaps. | 3 matches. | Match |
+| [1,1,3,3,2,2] | [2,2,3,3,1,1] | [2,2,3,3,1,1]. | Match |
+| [11,79,35,58,80,21,59,66,100,98] | Every position is the reverse of the recorded original array; final source uses rand() and swaps. | [98,100,66,59,21,80,58,35,79,11]. | Match |
 
 <br>
 
